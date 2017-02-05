@@ -1,6 +1,10 @@
 # SuiteransのWikiへようこそ
 Suiteransは、フリーの交通シミュレーションゲーム Simutrans のアドオンファイル形式であるpakファイルを閲覧・管理可能とする(ことを目標とした)プログラムです。
 
+##ダウンロードリンク
+
+[DropBox](https://www.dropbox.com/sh/ttoiatgjj55xki6/AADKTGgWw4Yvlcnj1e5ahMgaa?dl=0) からダウンロードできます。
+
 ## つかいかた
 
 ### PakSuiteを作成して使う
